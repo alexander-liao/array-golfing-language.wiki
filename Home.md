@@ -1,11 +1,11 @@
-# $name
+# AGL: Array Golfing Language
 Recreational Programming Language focusing on list manipulation
 
 # data types
-There are only two data types in $name. Numbers, and lists. Lists can only contain numbers. All numbers are Python `int`s, `float`s, or `complex`s. Literals can only generate `float`s and `complex`s, but `int`s can be obtained through functions. `int`s and `float`s that are divisible by `1` are treated the same way.
+There are only two data types in AGL. Numbers, and lists. Lists can only contain numbers. All numbers are Python `int`s, `float`s, or `complex`s. Literals can only generate `float`s and `complex`s, but `int`s can be obtained through functions. `int`s and `float`s that are divisible by `1` are treated the same way.
 
 # syntax
-The syntax for $name is fairly intuitive if you know the syntax of [Jelly](https://github.com/DennisMitchell/jelly). Since there are only numbers and lists, all other syntactical components are just shorthand for numbers. List syntax doesn't exist because it's covered by string syntax, which is almost always shorter anyway.
+The syntax for AGL is fairly intuitive if you know the syntax of [Jelly](https://github.com/DennisMitchell/jelly). Since there are only numbers and lists, all other syntactical components are just shorthand for numbers. List syntax doesn't exist because it's covered by string syntax, which is almost always shorter anyway.
 
 `”a`: single character literal. Yields `ord('a')`  
 `\n`: single escaped character literal. Yields `ord('\n')`  
@@ -20,7 +20,7 @@ The syntax for $name is fairly intuitive if you know the syntax of [Jelly](https
 `?ȷ?`: Scientific notation literal. Left argument defaults to `1`. Right argument defaults to `⨉10³`
 
 # logic/control flow
-$name is stack-based, but operations that require more values than present will take command line/default arguments to save some bytes here and there.
+AGL is stack-based, but operations that require more values than present will take command line/default arguments to save some bytes here and there.
 
 # long functions
 `∑...}`: Sum with a certain (monadic) function.  
